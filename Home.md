@@ -9,5 +9,6 @@ The following files should be in the same directory:
 * info.sh: Script that provides information about the program.  More like an "About us" file.
 * user_input.sh: Receives user input or feedback and writes to daily .csv files.
 
-### It is recommended to use [dropbox-uploader](https://github.com/andreafabrizi/Dropbox-Uploader) or some such other script to back-up any daily data collected to the cloud, via a scheduled cron job.
+### Back-up data to cloud
+It is recommended to use [dropbox-uploader](https://github.com/andreafabrizi/Dropbox-Uploader) or some such other script to back-up any daily data collected to the cloud, via a scheduled cron job.
 
